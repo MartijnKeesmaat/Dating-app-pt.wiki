@@ -66,7 +66,7 @@ Bron: [Dylan C. Kendal - _Writing good commit messages_](https://github.com/erla
 
 * Master (branch)
   
-  Master beschermen (Pull request & code review).
+  Master beschermen (Pull request & code review (minimaal 1)).
 
   * Develop (branch)
 
