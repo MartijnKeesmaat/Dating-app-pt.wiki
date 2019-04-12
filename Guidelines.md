@@ -69,3 +69,5 @@ _For deployment we used Heroku. This was already in the repository we started to
 ## Pull request
 
 When a feature is ready a _pull request_ should be created to the **develop** branch with a minimum of 1 code review.
+
+_We wanted a minimum of one code review per pull request since we should at least once check if the code didn't break anything and to check for small mistakes which you could easily overlook (for instance console.log). Sometimes we even did more code reviews, depending on how busy we were with our own features. But for every pull request at least one review was requested and done._
