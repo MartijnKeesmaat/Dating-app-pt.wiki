@@ -28,8 +28,6 @@
 * Inlog feature &#10004;
 * Register feature &#10004;
 * Ice-breaker &#10004;
-* <del>Spotify / Soundcloud music (mini) player &#10004;</del> 
-* <del>Friend request</del>
 * Extra feature: favorites
 * Event
 
