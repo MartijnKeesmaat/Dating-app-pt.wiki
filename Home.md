@@ -1,5 +1,12 @@
 In [Project Tech](https://github.com/cmda-bt/pt-course-18-19) you'll build a dynamic prototype of a web application. In different roles, you take a well-argued position on, among other things, the privacy and security aspects of the application. You'll also learn to *navigate the command line*, version control with *Git & GitHub* and make sure *code style* is consistent.
 
+## Content of the wiki
+- [Research](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Research)
+- [Concept](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Concept)
+- [Guidelines](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Guidelines)
+- [Database](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Database)
+- [Contributions](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Contributions)
+
 ## Our project
 Muze is a dating website for people in the music industry. You can find a likeminded person by filtering and start a conversation with an icebreaker.
 
@@ -11,10 +18,3 @@ Muze is a dating website for people in the music industry. You can find a likemi
 
 ### Icebreaker
 ![Icebreaker](https://github.com/Kalemis/Assignments/blob/master/artboards/Schermafbeelding%202019-04-12%20om%2010.29.22.png)
-
-## Content of the wiki
-- [Research](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Research)
-- [Concept](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Concept)
-- [Guidelines](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Guidelines)
-- [Database](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Database)
-- [Contributions](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Contributions)
