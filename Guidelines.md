@@ -1,5 +1,3 @@
-# Guidelines
-
 **Repository**
 
 Chosen repository: [Dating App - @Kalemis](https://github.com/kalemis/assignments)
