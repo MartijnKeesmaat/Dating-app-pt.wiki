@@ -1,80 +1,83 @@
-# Concept & Richtlijnen
+# Concept & Guidelines
 
 * [Concept](#concept)
-* [Richtlijnen](#richtlijn)
+* [Guidelines](#richtlijn)
 
 ## <a name="concept"></a>Concept
 
 &#8212; DATING APP &#8212;
 
-* Match op basis van films of series
-* Date in het vliegtuig / trein / bus / tram
-* Matching op foto's onderwerpen
-* **Mensen (die muziek maken) matchen door muziek** &#60; -
-* Match op basis van een gedicht of verhaal
+* Matching through films and series
+* Find a date in the airplane / train / bus / tram
+* Matching through photo's of subjects
+* **Match people (who create music) through music** &#60;
+* Match through a poem or short story
 
-**Dit hebben we:**
+**Requirement list:**
 
-* Filter feature &#10004; _(Muziek genre)_
+* Filter feature &#10004;
 * Inlog feature &#10004;
-* Matching met <del>foto's feature</del> <ins>muziek vragen</ins> &#10004;
+* Register feature &#10004;
+* Ice-breaker &#10004;
 * <del>Spotify / Soundcloud music (mini) player &#10004;</del> 
-* Registreren
 * <del>Friend request</del>
-* Extra feature: verlanglijstje / favorietenlijstje
-* Evenement
+* Extra feature: favorites
+* Event
 
 
 
 
 
-## <a name="richtlijn"></a>Richtlijnen
+## <a name="richtlijn"></a>Guidelines
 
 **Repository**
 
-Gekozen repository: [Dating App - @Kalemis](https://github.com/kalemis/assignments)
+Chosen repository: [Dating App - @Kalemis](https://github.com/kalemis/assignments)
+We used this repo because it has the most solid foundation. Other advantages were that it uses ejs as a templating engine and mostly follows the examples from the class. This allows everybody to understand the project more easily than other repo's.
 
 Development in: [Dating app (Forked) - @MartijnKeesmaat](https://github.com/MartijnKeesmaat/Dating-app-pt)
+We forked the repository and made sure everyone had access to this repository.
 
 **Doelgroep**
 
-Jonge muziekliefhebbers van 16 tot 26 jaar.
+Music-lovers from 16 - 45 years old.
 
-**Communicatie**
+**Communication**
 
-* Whatsapp
-* Github Projects
+* Whatsapp (for day to day contact)
+* Github Projects (kanban board)
+* A standard of 2 times a week of teamwork at the HvA.
 
-**Code standaard**
+**Code standard**
 
 [ES6](http://exploringjs.com/es6/ch_core-features.html)
 
 **Linters**
 
-Bekijk [.eslintrc.js](https://github.com/MartijnKeesmaat/Dating-app-pt/blob/master/.eslintrc.js)
+See: [.eslintrc.js](https://github.com/MartijnKeesmaat/Dating-app-pt/blob/master/.eslintrc.js)
 
-**Commit message richtlijnen**
+**Commit message guidelines**
 
-* Gebruik 'Change', 'Fix', 'Add', 'Delete'
-* Wees kort en bondig
-* Eindig niet met punt
-* Max. 10 woorden in titel
+* Use of 'Change', 'Fix', 'Add', 'Delete'
+* Keep it simple
+* Never end with a dot (.)
+* Max. 10 words in a title
 
-Bron: [Dylan C. Kendal - _Writing good commit messages_](https://github.com/erlang/otp/wiki/writing-good-commit-messages)
+Source: [Dylan C. Kendal - _Writing good commit messages_](https://github.com/erlang/otp/wiki/writing-good-commit-messages)
 
 **Branching workflow**
 
 * Master (branch)
   
-  Master beschermen (Pull request & code review (minimaal 1)).
+  Master protection (Pull request & code review (minimum of 1)).
 
   * Develop (branch)
 
-    Testversie van app.
+    For testing purposes of the app.
 
      * Features (branch)
        
-       Map met alle features.
+       With all the features
 
          * Filter  (feature 1)
          * Profiel (feature 2)
@@ -83,8 +86,8 @@ Bron: [Dylan C. Kendal - _Writing good commit messages_](https://github.com/erla
 
 **Deployment**
 
-Deployment aan het eind van elke week.
+Deployment at the end of each week.
 
 **Pull request**
 
-Als feature klaar is een _pull request_ naar **develop** branch met 1 persoon die de code reviewt.
+When a feature is ready a _pull request_ should be created to the **develop** branch with a minimum of 1 code review.
