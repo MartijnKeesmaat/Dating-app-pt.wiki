@@ -4,7 +4,7 @@
 * Matching through films and series
 * Find a date in the airplane / train / bus / tram
 * Matching through photo's of subjects
-* **Match people (who create music) through music** &#60;
+* **Match people based on their taste of music ** &#60;
 * Match through a poem or short story
 
 
