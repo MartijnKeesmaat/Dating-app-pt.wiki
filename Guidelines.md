@@ -1,4 +1,4 @@
-**Repository**
+## Repository
 
 Chosen repository: [Dating App - @Kalemis](https://github.com/kalemis/assignments)
 We used this repo because it has the most solid foundation. Other advantages were that it uses ejs as a templating engine and mostly follows the examples from the class. This allows everybody to understand the project more easily than other repo's.
@@ -6,25 +6,31 @@ We used this repo because it has the most solid foundation. Other advantages wer
 Development in: [Dating app (Forked) - @MartijnKeesmaat](https://github.com/MartijnKeesmaat/Dating-app-pt)
 We forked the repository and made sure everyone had access to this repository.
 
-**Doelgroep**
+## Doelgroep
 
 Music-lovers from 16 - 45 years old.
 
-**Communication**
+## Communication
 
 * Whatsapp (for day to day contact)
 * Github Projects (kanban board)
 * A standard of 2 times a week of teamwork at the HvA.
 
-**Code standard**
+## Code standard
 
 [ES6](http://exploringjs.com/es6/ch_core-features.html)
 
-**Linters**
+_We decided we wanted to use ES6 because we believe that we will need to use this more often in the future. Most importantly, during our internship many will be using ES6. So it would be a great learning opportunity and preparation. We also did a little bit of research and the majority was really positive._ 
+
+_Example: [this article about why you should use ES6](http://blog.thefirehoseproject.com/posts/12-reasons-es6-future-javascript-web-development/)_
+
+## Linters
 
 See: [.eslintrc.js](https://github.com/MartijnKeesmaat/Dating-app-pt/blob/master/.eslintrc.js)
 
-**Commit message guidelines**
+_We decided to use this ES lint as a linter for our code. We decided to use the google standard, which was already in the repository from Artemis. The setup used was created by Google, but she already found that is was a bit too strict in some cases. So we adjusted the setup just a little bit and it worked perfectly after that._
+
+## Commit message guidelines
 
 * Use of 'Change', 'Fix', 'Add', 'Delete'
 * Keep it simple
@@ -33,7 +39,9 @@ See: [.eslintrc.js](https://github.com/MartijnKeesmaat/Dating-app-pt/blob/master
 
 Source: [Dylan C. Kendal - _Writing good commit messages_](https://github.com/erlang/otp/wiki/writing-good-commit-messages)
 
-**Branching workflow**
+_We looked at a few common commit message guidelines and chose the one created by Dylan C. Kendal. We really liked this one because it focusses on keeping your messages clean and simple. This one was a really good option because it is so simple since not all of our team members are that used to using git._
+
+## Branching workflow
 
 * Master (branch)
   
@@ -52,10 +60,14 @@ Source: [Dylan C. Kendal - _Writing good commit messages_](https://github.com/er
          * Login   (feature 3)
          * etc.
 
-**Deployment**
+_The first thing we did was protecting our master branch. We wanted to prevent to ever commit to master since that is where the real problems can arise. After that we created a develop branch which would be our test branch. In this branch we test everything before we merge it with master. This branch is used for a final test of the features together. But each separate feature has their own branch too. In this branch we create the feature and test it, make changes after a code review and then merge it with develop again where we can test it with all the other features too. We really wanted to work in this way since not everyone is used to using git and otherwise a lot of problems could arise. Even if we all were really experienced in git, we would still probably use this way of working since it is really save._
+
+## Deployment
 
 Deployment at the end of each week.
 
-**Pull request**
+_For deployment we used Heroku. This was already in the repository we started to work with from Artemis. She chose Heroku, even though her initial choice was Now but that didn't work very well. So with a little bit more setup it worked really well with Heroku. We actually didn't deploy from the same machine, so we also did a setup on Martijn's computer and that worked really well too. We managed to get continuous deployment working._
+
+## Pull request
 
 When a feature is ready a _pull request_ should be created to the **develop** branch with a minimum of 1 code review.
