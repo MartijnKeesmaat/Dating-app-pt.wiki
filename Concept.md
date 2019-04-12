@@ -7,3 +7,6 @@
 - Aim: So many connections build common artists or producers 
 
 ![](https://github.com/Loquino/pt-course-18-19/raw/master/Sources/fineas-gavre-1120985-unsplash.jpg)
+
+# Moodboard
+![](https://github.com/Loquino/pt-course-18-19/raw/master/Sources/Moodboard.jpg)
