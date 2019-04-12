@@ -9,4 +9,7 @@ From this repository, we used a feature which shows a message when logged in. We
 ### [@MartijnKeesmaat](https://github.com/MartijnKeesmaat/dating-app)
 We added the design-style and responsive styling from this repository. We also used the ice-breaker feature, its goal is to start a conversation more easily by first answering a couple of questions.
 
+### [@Deiver](https://github.com/Loquino/pt-course-18-19/wiki/Design-inventory)
+For the team project we agreed that we would apply my concept to this project. Because of this we have made a dating app for people who make music or listen. With the link above, you can go to the wiki where my concept is explained. I also add an addition to the registration form. This make it possible that music lovers can be matched to each other.
+
  
