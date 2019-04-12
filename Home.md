@@ -1,6 +1,6 @@
-Welcome to the Dating-app-pt wiki!
+In [Project Tech](https://github.com/cmda-bt/pt-course-18-19) you'll build a dynamic prototype of a web application. In different roles, you take a well-argued position on, among other things, the privacy and security aspects of the application. You'll also learn to *navigate the command line*, version control with *Git & GitHub* and make sure *code style* is consistent.
 
-## Muze
+## Our project
 Muze is a dating website for people in the music industry. You can find a likeminded person by filtering and start a conversation with an icebreaker.
 
 ### Home
