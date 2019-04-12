@@ -1,19 +1,17 @@
 ## Repository
 
 Chosen repository: [Dating App - @Kalemis](https://github.com/kalemis/assignments)
-We used this repo because it has the most solid foundation. Other advantages were that it uses ejs as a templating engine and mostly follows the examples from the class. This allows everybody to understand the project more easily than other repo's.
+
+_We used this repo because it has the most solid foundation. Other advantages were that it uses ejs as a templating engine and mostly follows the examples from the class. This allows everybody to understand the project more easily than other repo's._
 
 Development in: [Dating app (Forked) - @MartijnKeesmaat](https://github.com/MartijnKeesmaat/Dating-app-pt)
-We forked the repository and made sure everyone had access to this repository.
 
-## Doelgroep
-
-Music-lovers from 16 - 45 years old.
+_We forked the repository and made sure everyone had access to this repository._
 
 ## Communication
 
-* Whatsapp (for day to day contact)
-* Github Projects (kanban board)
+* Whatsapp _(for day to day contact)_
+* Github Projects _(kanban board)_
 * A standard of 2 times a week of teamwork at the HvA.
 
 ## Code standard
