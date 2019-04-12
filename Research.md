@@ -1,4 +1,3 @@
-# Competitive analyses
 ![Competitive analyses](https://github.com/MartijnKeesmaat/dating-app/blob/master/hosted-images/app/analyses.png?raw=true) <br>
 
 ### Conclusion
