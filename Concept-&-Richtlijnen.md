@@ -1,34 +1,4 @@
-# Concept & Guidelines
-
-* [Concept](#concept)
-* [Guidelines](#richtlijn)
-
-## <a name="concept"></a>Concept
-
-&#8212; DATING APP &#8212;
-
-* Matching through films and series
-* Find a date in the airplane / train / bus / tram
-* Matching through photo's of subjects
-* **Match people (who create music) through music** &#60;
-* Match through a poem or short story
-
-**Requirement list:**
-
-* Filter feature &#10004;
-* Inlog feature &#10004;
-* Register feature &#10004;
-* Ice-breaker &#10004;
-* <del>Spotify / Soundcloud music (mini) player &#10004;</del> 
-* <del>Friend request</del>
-* Extra feature: favorites
-* Event
-
-
-
-
-
-## <a name="richtlijn"></a>Guidelines
+# Guidelines
 
 **Repository**
 
