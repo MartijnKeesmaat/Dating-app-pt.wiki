@@ -74,3 +74,6 @@ _We wanted a minimum of one code review per pull request since we should at leas
 
 ## CSS Preprocessor
 An important feature of CSS-preprocessors is the ability to distribute the styling code into multiple files. This feature is crucial to our project because we'll be working together with at least 2 or more people on our styling at a time. It will also help with keeping our styling clean and orderly. To stay consistent with our branding we used a set of variables. This feature is also available in newer versions of CSS, but since we want to [support IE](https://caniuse.com/#search=css%20variables), we cannot use the standard implementation of CSS variables.
+
+At the moment we are using SASS. But before we tried out PostCSS.
+[See here why we changed to SASS](https://github.com/MartijnKeesmaat/dating-app/wiki/4.6_PostCSS-vs-SASS)
