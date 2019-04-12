@@ -12,6 +12,9 @@ Muze is a dating website for people in the music industry. You can find a likemi
 ### Icebreaker
 ![Icebreaker](https://github.com/Kalemis/Assignments/blob/master/artboards/Schermafbeelding%202019-04-12%20om%2010.29.22.png)
 
-## Content
-- [Concept & Richtlijnen](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Concept-&-Richtlijnen)
+## Content of the wiki
+- [Research](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Research)
+- [Concept](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Concept)
+- [Guidelines](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Guidelines)
+- [Database](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Database)
 - [Contributions](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Contributions)
