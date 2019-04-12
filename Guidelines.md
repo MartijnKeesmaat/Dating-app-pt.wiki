@@ -58,16 +58,19 @@ _We looked at a few common commit message guidelines and chose the one created b
          * Login   (feature 3)
          * etc.
 
-_The first thing we did was protecting our master branch. We wanted to prevent to ever commit to master since that is where the real problems can arise. After that we created a develop branch which would be our test branch. In this branch we test everything before we merge it with master. This branch is used for a final test of the features together. But each separate feature has their own branch too. In this branch we create the feature and test it, make changes after a code review and then merge it with develop again where we can test it with all the other features too. We really wanted to work in this way since not everyone is used to using git and otherwise a lot of problems could arise. Even if we all were really experienced in git, we would still probably use this way of working since it is really save._
+_The first thing we did was protecting our master branch. We wanted to prevent to ever commit to master since that is where the real problems can arise. After that, we created a develop branch which would be our test branch. In this branch, we test everything before we merge it with master. This branch is used for a final test of the features together. But each separate feature has its own branch too. In this branch, we create the feature and test it, make changes after a code review and then merge it with develop again where we can test it with all the other features too. We really wanted to work in this way since not everyone is used to using git and otherwise a lot of problems could arise. Even if we all were really experienced in git, we would still probably use this way of working since it is really save._
 
 ## Deployment
 
 Deployment at the end of each week.
 
-_For deployment we used Heroku. This was already in the repository we started to work with from Artemis. She chose Heroku, even though her initial choice was Now but that didn't work very well. So with a little bit more setup it worked really well with Heroku. We actually didn't deploy from the same machine, so we also did a setup on Martijn's computer and that worked really well too. We managed to get continuous deployment working._
+_For deployment we used Heroku. This was already in the repository we started to work with from Artemis. She chose Heroku, even though her initial choice was Now but that didn't work very well. So with a little bit more setup, it worked really well with Heroku. We actually didn't deploy from the same machine, so we also did a setup on Martijn's computer and that worked really well too. We managed to get continuous deployment working._
 
-## Pull request
+## Pull-request
 
 When a feature is ready a _pull request_ should be created to the **develop** branch with a minimum of 1 code review.
 
-_We wanted a minimum of one code review per pull request since we should at least once check if the code didn't break anything and to check for small mistakes which you could easily overlook (for instance console.log). Sometimes we even did more code reviews, depending on how busy we were with our own features. But for every pull request at least one review was requested and done._
+_We wanted a minimum of one code review per pull request since we should at least once check if the code didn't break anything and to check for small mistakes which you could easily overlook (for instance console.log). Sometimes we even did more code reviews, depending on how busy we were with our own features. But for every pull request, at least one review was requested and done._
+
+## CSS Preprocessor
+An important feature of CSS-preprocessors is the ability to distribute the styling code into multiple files. This feature is crucial to our project because we'll be working together with at least 2 or more people on our styling at a time. It will also help with keeping our styling clean and orderly. To stay consistent with our branding we used a set of variables. This feature is also available in newer versions of CSS, but since we want to [support IE](https://caniuse.com/#search=css%20variables), we cannot use the standard implementation of CSS variables.
