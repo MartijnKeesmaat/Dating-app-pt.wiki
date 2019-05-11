@@ -22,5 +22,12 @@ Wat wij graag erbij zouden willen zetten is nog het filteren op basis van instru
 
 Voor desktop hebben wij gekozen voor 3 kolommen, dit omdat 3 net iets overzichtelijker is dan 4 op een rij. Op de mobiele versie hebben wij 1 kolom. Verder hebben we ons profiel rechtsboven gezet met de naam van de gebruiker en een foto erbij doen. Dit omdat na ons onderzoek blijkt dat gebruikers gewend zijn geraakt om profiel/inloggen/uitloggen altijd rechtsboven te hebben. Zie wiki voor meer.
 
+
+**Mobile version**
+
 <img width="940" alt="Schermafbeelding 2019-05-11 om 13 40 56" src="https://user-images.githubusercontent.com/37700441/57574117-5b929d00-7433-11e9-954c-7617ee842dac.png">
+
+
+**Desktop version**
+
 <img width="240" alt="Schermafbeelding 2019-05-11 om 13 41 17" src="https://user-images.githubusercontent.com/37700441/57574118-5b929d00-7433-11e9-8f92-fbc91fffc29e.png">
