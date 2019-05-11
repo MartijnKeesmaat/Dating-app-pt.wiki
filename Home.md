@@ -5,6 +5,7 @@ In [Project Tech](https://github.com/cmda-bt/pt-course-18-19) you'll build a dyn
 - [Visual Identity](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Visual-Identity) _(new)_
 - [Concept](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Concept)
 - [Login & register](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Login-&-Register) _(new)_
+- [Filters & layout](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Filters-&-Layout) _(new)_
 - [Ice-breaker flow](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Ice-breaker-flow) _(new)_
 - [Guidelines](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Guidelines)
 - [Database](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Database)
