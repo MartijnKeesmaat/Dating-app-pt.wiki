@@ -1,9 +1,10 @@
 # Filters
 
 Op de homepagina hebben wij 3 soorten filters. 
-•	Age (high -low)
-•	Age (low- high)
-•	New
+
+* Age (high -low)
+* Age (low- high)
+* New
 
 Wij hebben voor deze 3 filters gekozen omdat deze van toepassing zijn op ons project. Leeftijd is natuurlijk van belang bij onze datingsite. Als wij matches willen hebben/zoeken is t van belang dat ze dezelfde leeftijd als de gebruiker hebben. Door middel van de leeftijd filter kunnen de onze matches ordenen om overzichtelijkheid te creëren.
 
