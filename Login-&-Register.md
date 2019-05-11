@@ -1,5 +1,3 @@
-# Login & Registreren
-
 ## Login
 
 Bij de login gebruiken we de data van de email en het wachtwoord, omdat emails uniek zijn en gelinkt is aan een persoon. De email gebruiken we niet in de app zelf, alleen voor het inloggen en registreren. We gebruiken geen gebruikersnamen, omdat we in deze dating app de namen van de personen zelf willen laten zien om het persoonlijker te maken.
