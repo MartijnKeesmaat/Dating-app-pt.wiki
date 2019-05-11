@@ -1,39 +1,38 @@
 # Muze Visual Identity
-Voor dit project hebben wij drie huisstijlen samengevoegd waar Kevin, Martijn en Artemis aan hebben meegewerkt. Deze huisstijl wordt hierover in drie delen uitgelegd waarom wij bepaalde kleuren, lettertypes en iconen we hebben gekozen.
-
+For this project we have merged three house styles in which Kevin, Martijn and Artemis participated. This corporate identity is explained in three parts about why we have chosen certain colors, fonts and icons.
+![Foto van tekst](https://raw.githubusercontent.com/MartijnKeesmaat/Dating-app-pt/Loquino-patch-1/wiki/muze-colors.jpg)
 ## Colors 
-Login/ Register  
-[Afbeelding]
+Login/Register  
+![Foto van tekst](https://raw.githubusercontent.com/MartijnKeesmaat/Dating-app-pt/Loquino-patch-1/wiki/login-page.png)
 
 Homepagina
-[Afbeelding]
+![Foto van tekst](https://raw.githubusercontent.com/MartijnKeesmaat/Dating-app-pt/Loquino-patch-1/wiki/user-page.png)
 
-### Uitleg
-Bij het inloggen en registeren hebben wij de bovenstaande kleuren gekozen omdat het de gebruiker de look en feel krijgt van het concept. Daarnaast geeft de kleur paars een creatief gevoel (bron: https://kunst-en-cultuur.infonu.nl/diversen/46024-wat-betekent-de-kleur-paars.html)
-Verder wordt er een call to action animatie gebruikt als je met je muis over de logo Muze gaat. Deze logo gaat dan van kleur veranderen tegelijkertijd bounced die naar voren en achteren naar de gebruiker toe.
+**Explanation**
 
-De gebruiker komt vervolgens op de homepagina waar de achtergrond wit wordt. Hierdoor krijgt de gebruiker een helder overzicht en kan hij zich beter focussen op de matchkaarten/personen. 
+At logging and registration page, we chose the above colors because it gives the user the look and feel of the concept. Beside, the color purple gives a creative feeling.([Bron](https://kunst-en-cultuur.infonu.nl/diversen/46024-wat-betekent-de-kleur-paars.html))
+Furthermore, there is an animation as call to action. You can see this when you move your mouse over the Muze logo. Then the logo will change color and at the same time bounced to the front and back towards in front of the user.
+
+After logging the user comes to the home page where the background turns white. This gives the user a clear overview and allows him to focus better on the match cards / people.
 
  
 ## Font 
-Nevis (Logo)
- 
-[Afbeelding]
 
-Montserrat (Alles tekst)
- 
-[Afbeelding]
+**Nevis** (Only for the logo)
 
-### Uitleg
-De eerste font wordt alleen gebruikt voor het logo de identiteit weergeeft van het concept. De tweede lettertype is voor de rest van de content wat betreft tekst. Dit standaard (nieuwe) CSS lettertype, is bewust gekozen om te verzorgen dat de laad snelheid van de site niet omlaag gaat. De gebruiker zullen hierdoor geen probleem hebben met wachttijd bij de muze site.
-(bron: https://makeawebsitehub.com/best-safe-web-fonts-html-css/)
+![Foto van tekst](https://raw.githubusercontent.com/MartijnKeesmaat/Dating-app-pt/Loquino-patch-1/wiki/logo.png)
+
+**Montserrat** (Content text)
+
+![Foto van tekst](https://raw.githubusercontent.com/MartijnKeesmaat/Dating-app-pt/Loquino-patch-1/wiki/font-text.png)
+
+**Explanation**
+
+The first font is only used when the logo represents the identity of the concept. The second font is for the rest of the content. This standard (new) CSS font, is deliberately chosen to care that does not go down the loading speed of the site. The user will therefore have no problem with waiting time at the muse site.([Bron](https://makeawebsitehub.com/best-safe-web-fonts-html-css/))
 
 ## Icons 
-[Afbeelding]
+![Foto van tekst](https://raw.githubusercontent.com/MartijnKeesmaat/Dating-app-pt/Loquino-patch-1/wiki/icons.png)
  
-Hart 
-Gesprek 
-Match percentage
+**Explanation**
 
-### Uitleg
-Met deze drie iconen wordt het concept vertrekt. Per icoon wordt een bepaalde functies aangekoppeld. Als eerst het hartje, hiermee kan en gebruiker aangeven dat hij de ander persoon leuk vindt. Ten tweede de gesprek starter/ice-breaker, als de gebruiker hierop klikt dan krijgt 
+The concept leaves with these three icons. A certain function is linked to each icon. First the heart, this allows a user to indicate that he or she likes the other person. Secondly the conversation / ice-breaker, if the user clicks on this, the user can start a conversation. If the user tries to interact with someone for the first time, he will see two images where you can choose one. On the basis of the chosen images, it is checked whether you have anything in common with the person who wants to talk. Finally, the third icon stands for the match percentage. A match percentage is displayed based on the interests of people.
