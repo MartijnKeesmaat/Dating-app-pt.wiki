@@ -1,7 +1,6 @@
 In this page, the flow of the ice-breaker will be explained. The process is broken down in 7 steps. From seeing the profile of someone to chatting. The goal of the ice-breaker is to make it easier to start a conversation with someone. This is done by presenting a set of image-pairs. The user can choose the image they prefer. After the ice-breaker is filled in, the user can send it to someone else. Once both people have stated their preferences you'll see the common interests.
 
 <br>
-<br>
 
 ![Flow 1](https://github.com/MartijnKeesmaat/Dating-app-pt/blob/master/wiki/ice-breaker/1.png?raw=true)
 ## 1 - The ice-breaker
@@ -48,6 +47,3 @@ As stated above, this modal will show the response of the user you sent an ice-b
 ![Flow 7](https://github.com/MartijnKeesmaat/Dating-app-pt/blob/master/wiki/ice-breaker/7.png?raw=true)
 ## 7 - Chat
 The chat feature we have built in the prototype is just a presentation of what the chat could look like. It is a hard-coded example since the main feature regards the flow before this phase of the prototype. In this view, it could show a button that shows common interests. Some basic features are also missing like a text-input for sending text messages. Another interesting idea is to have an audio input where you can play some music and send it to the other person.
-
-<br>
-<br>
