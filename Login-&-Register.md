@@ -1,5 +1,3 @@
-# Login & Registreren
-
 ## Login
 
 ![Loginpage](https://github.com/MartijnKeesmaat/Dating-app-pt/blob/develop/wiki/login.png)
