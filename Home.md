@@ -2,6 +2,7 @@ In [Project Tech](https://github.com/cmda-bt/pt-course-18-19) you'll build a dyn
 
 ## Content of the wiki
 - [Research](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Research)
+- [Visual Identity](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/visualidentity)
 - [Concept](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Concept)
 - [Guidelines](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Guidelines)
 - [Database](https://github.com/MartijnKeesmaat/Dating-app-pt/wiki/Database)
