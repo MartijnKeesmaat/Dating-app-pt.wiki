@@ -2,7 +2,7 @@
 
 ## Login
 
-![Loginpage](login.png)
+![Loginpage](https://github.com/MartijnKeesmaat/Dating-app-pt/blob/develop/wiki/login.png)
 
 Bij de login gebruiken we de data van de e-mail en het wachtwoord, omdat een e-mail uniek is en gelinkt is aan een persoon. De e-mail gebruiken we niet in de app zelf, alleen voor het inloggen en registreren. We gebruiken geen gebruikersnamen, omdat we in deze dating app de namen van de personen zelf willen laten zien om het persoonlijker te maken.
 
@@ -10,13 +10,13 @@ Het wachtwoord is gelinkt aan de persoon met de e-mail en kan alleen bij een mat
 
 ## Registreren
 
-![Registerpage](register.png)
+![Registerpage](https://github.com/MartijnKeesmaat/Dating-app-pt/blob/develop/wiki/register.png)
 
 Het registreerformulier bevat veel datapunten. Dit hebben we gedaan om het profiel dat gemaakt wordt zo compleet mogelijk te maken, zodat de gebruiker zelf niet het profiel hoeft te bewerken en gelijk kan zoeken naar een potentiële date, en zodat andere gebruikers kunnen zien dat het een echt persoon is die de app gebruikt.
 
 ### Gegevens
 
-![Registerform showing email, password and file-selection](registerform-start.png)
+![Registerform showing email, password and file-selection](https://github.com/MartijnKeesmaat/Dating-app-pt/blob/develop/wiki/registerform-start.png)
 
 #### E-mail
 
@@ -42,7 +42,7 @@ De gebruiker kan een profielfoto uploaden, zodat andere gebruikers kunnen zien h
 
 We hebben ervoor gekozen om de gebruiker een bestand te laten uploaden, omdat de gebruiker direct na het registreren zijn profiel kan gebruiken met de foto die is geüpload en om er voor te zorgen dat er minder profielen komen zonder profielfoto's.
 
-![Registerform showing textfield for first and lastname, age and location](registerform-mid.png)
+![Registerform showing textfield for first and lastname, age and location](https://github.com/MartijnKeesmaat/Dating-app-pt/blob/develop/wiki/registerform-mid.png)
 
 #### Naam
 
@@ -56,7 +56,7 @@ De gebruiker kan zijn leeftijd invoeren, die laat zien op het profiel hoe oud de
 
 De gebruiker kan zijn locatie invoeren, om te laten weten waar de gebruiker zich ongeveer bevindt. Hiermee kunnen andere gebruikers makkelijker een date vinden in de buurt.
 
-![Registerform showing list of options for choosing music taste](registerform-end.png)
+![Registerform showing list of options for choosing music taste](https://github.com/MartijnKeesmaat/Dating-app-pt/blob/develop/wiki/registerform-end.png)
 
 #### Biografie
 
