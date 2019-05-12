@@ -36,3 +36,13 @@ The first font is only used when the logo represents the identity of the concept
 **Explanation**
 
 The concept leaves with these three icons. A certain function is linked to each icon. First the heart, this allows a user to indicate that he or she likes the other person. Secondly the conversation / ice-breaker, if the user clicks on this, the user can start a conversation. If the user tries to interact with someone for the first time, he will see two images where you can choose one. On the basis of the chosen images, it is checked whether you have anything in common with the person who wants to talk. Finally, the third icon stands for the match percentage. A match percentage is displayed based on the interests of people.
+
+## Profile page
+
+![](https://github.com/MartijnKeesmaat/Dating-app-pt/blob/visual-identity-user-page/wiki/profile-1.png)
+![](https://github.com/MartijnKeesmaat/Dating-app-pt/blob/visual-identity-user-page/wiki/profile-2.png)
+
+**Explanation**
+This is the profile page of each user. Only on your own account you can remove the account. The first image shows the account when the icebreaker is not yet completed. When you click on the message icon you start the icebreaker. Once completed, you see the percentage from that match (second image). You can also like someone's account by clicking on the heart icon. 
+
+Each profile shows a picture, name, age, city, bio, function and interests.
