@@ -43,6 +43,7 @@ The concept leaves with these three icons. A certain function is linked to each 
 ![](https://github.com/MartijnKeesmaat/Dating-app-pt/blob/visual-identity-user-page/wiki/profile-2.png)
 
 **Explanation**
+
 This is the profile page of each user. Only on your own account you can remove the account. The first image shows the account when the icebreaker is not yet completed. When you click on the message icon you start the icebreaker. Once completed, you see the percentage from that match (second image). You can also like someone's account by clicking on the heart icon. 
 
 Each profile shows a picture, name, age, city, bio, function and interests.
