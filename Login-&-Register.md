@@ -16,10 +16,6 @@ Het registreerformulier bevat veel datapunten. Dit hebben we gedaan om het profi
 
 ![Registerform showing email, password and file-selection](https://github.com/MartijnKeesmaat/Dating-app-pt/blob/develop/wiki/registerform-start.png)
 
-#### E-mail
-
-De e-mail wordt alleen gebruikt voor het inloggen en voor de validatie van de gebruiker. We gebruiken een e-mail omdat het unieke informatie is die door maar een persoon te gebruiken is.
-
 #### Wachtwoord
 
 Het wachtwoord heeft geen eisen waar het aan moet voldoen, maar moet bij het registreren en inloggen versleuteld worden verzonden. Eisen waar het wachtwoord aan zou moeten voldoen zijn:
