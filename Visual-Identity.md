@@ -1,5 +1,5 @@
 # Muze Visual Identity
-For our group project, we have merged three styles in which Kevin, Martijn, and Artemis participated. This document will explain why we have chosen the colors, fonts, and icons. With theses styles combined, we wanted to create an interface that feels creative, energetic and joyful.
+For our group project, we have merged three styles in which Kevin, Martijn, and Artemis participated. This document will explain why we have chosen the colors, fonts, and icons. With these styles combined, we wanted to create an interface that feels creative, energetic and joyful.
 
 
 ## Colors
@@ -18,13 +18,14 @@ Too much purple brings out qualities of irritability, impatience, and arrogance.
 
 <br>
 
-![Foto van tekst](https://raw.githubusercontent.com/MartijnKeesmaat/Dating-app-pt/Loquino-patch-1/wiki/login-page.png)
 ### Practical use 
+![Foto van tekst](https://raw.githubusercontent.com/MartijnKeesmaat/Dating-app-pt/Loquino-patch-1/wiki/login-page.png)
 Here you see an example of the color applied to a UI. The purple gradient is being used for the background. The white will be used as a content background or for font-colors/borders. The orange is used for the call-to-action.
 
+<br>
 
 ![Homepage demo](https://github.com/MartijnKeesmaat/Dating-app-pt/blob/master/wiki/home-demo.gif)
-After logging the user comes to the home page where the background turns white. This gives the user a clear overview and allows him to focus better on the match cards/people.
+Once logged in the user is greeted by the home screen. As mentioned above, purple can be used too much. Since we want to give the user a clear overview of the content, we decided to keep the rest of the screens more simple and use white for the background. 
 
 
  
