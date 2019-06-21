@@ -1,8 +1,7 @@
-# Muze Visual Identity
-For our group project, we have merged three styles in which Kevin, Martijn, and Artemis participated. This document will explain why we have chosen the colors, fonts, and icons. With these styles combined, we wanted to create an interface that feels creative, energetic and joyful.
+For our group portion of project-tech, we have merged three styles in which Kevin, Martijn, and Artemis participated. This document will explain why we have chosen the colors, fonts, and icons. With these styles combined, we wanted to create an interface that feels creative, energetic and joyful.
 
 
-## Colors
+# Colors
 ### Orange
 (“Color Wheel Pro: Color Meaning”, z.d.) mentioned that: "orange combines the **energy** of red and the **happiness** of yellow. It is associated with **joy**, sunshine, and the tropics. Orange represents enthusiasm, fascination, **happiness**, **creativity**, determination, attraction, success, encouragement, and stimulation." 
 These traits make the orange color a great fit for our concept. Supporting the concept of energy, joy, and happiness, as well as creativity.
@@ -29,19 +28,42 @@ Once logged in the user is greeted by the home screen. As mentioned above, purpl
 
 
  
-## Font 
+# Typography
 
-**Nevis** (Only for the logo)
+### Montserrat
 
-![Foto van tekst](https://raw.githubusercontent.com/MartijnKeesmaat/Dating-app-pt/Loquino-patch-1/wiki/logo.png)
+![](https://brand.duke.edu/wp-content/uploads/sites/42/2018/12/type-specimens_Montserrat-17.png)
+"The old posters and signs in the traditional Montserrat neighborhood of Buenos Aires inspired Julieta Ulanovsky to design this typeface and rescue the beauty of urban typography that emerged in the first half of the twentieth century. As urban development changes that place, it will never return to its original form and loses forever the designs that are so special and unique. The letters that inspired this project to have work, dedication, care, color, contrast, light and life, day and night!" (“Google Fonts”, z.d.)
 
-**Montserrat** (Content text)
+According to Lollypop Design Studio, Montserrat is recommended for: fun looking websites, it creates a majestic yet fun look.
+
+This typeface comes in three variants and evokes the modernist style of the early 20th century, however, it feels less formal than, say, Futura. Montserrat really shines for short pieces of all caps and the geometric simplicity of the letters. In lowercase, Montserrat is still a pretty nice font with a nice large x-height and a lot more character than Arial or Helvetica. (Lollypop Design Studio, z.d.)
+
+The main characteristics of Montserrat that attracted us were the balance between playfulness, character, and readability. 
+
 
 ![Foto van tekst](https://raw.githubusercontent.com/MartijnKeesmaat/Dating-app-pt/Loquino-patch-1/wiki/font-text.png)
+Here you can see how we used Montserrat for a colorful application. 
 
-**Explanation**
+
+
 
 The first font is only used when the logo represents the identity of the concept. The second font is for the rest of the content. This standard (new) CSS font, is deliberately chosen to care that does not go down the loading speed of the site. The user will therefore have no problem with waiting time at the muse site.([Bron](https://makeawebsitehub.com/best-safe-web-fonts-html-css/))
+
+
+
+
+
+
+
+
+
+### Nevis
+(Only for the logo)
+![Foto van tekst](https://raw.githubusercontent.com/MartijnKeesmaat/Dating-app-pt/Loquino-patch-1/wiki/logo.png)
+
+
+
 
 ## Icons 
 ![Foto van tekst](https://raw.githubusercontent.com/MartijnKeesmaat/Dating-app-pt/Loquino-patch-1/wiki/icons.png)
