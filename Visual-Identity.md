@@ -31,8 +31,7 @@ Once logged in the user is greeted by the home screen. As mentioned above, purpl
 # Typography
 
 ### Montserrat
-
-![](https://brand.duke.edu/wp-content/uploads/sites/42/2018/12/type-specimens_Montserrat-17.png)
+![](https://cdn-images-1.medium.com/max/1600/1*QgDybiqLiSjGoKoXnDKl_A.jpeg)
 "The old posters and signs in the traditional Montserrat neighborhood of Buenos Aires inspired Julieta Ulanovsky to design this typeface and rescue the beauty of urban typography that emerged in the first half of the twentieth century. As urban development changes that place, it will never return to its original form and loses forever the designs that are so special and unique. The letters that inspired this project to have work, dedication, care, color, contrast, light and life, day and night!" (“Google Fonts”, z.d.)
 
 According to Lollypop Design Studio, Montserrat is recommended for: fun looking websites, it creates a majestic yet fun look.
@@ -41,36 +40,20 @@ This typeface comes in three variants and evokes the modernist style of the earl
 
 The main characteristics of Montserrat that attracted us were the balance between playfulness, character, and readability. 
 
+<br>
 
 ![Foto van tekst](https://raw.githubusercontent.com/MartijnKeesmaat/Dating-app-pt/Loquino-patch-1/wiki/font-text.png)
+
 Here you can see how we used Montserrat for a colorful application. 
 
 
-
-
-The first font is only used when the logo represents the identity of the concept. The second font is for the rest of the content. This standard (new) CSS font, is deliberately chosen to care that does not go down the loading speed of the site. The user will therefore have no problem with waiting time at the muse site.([Bron](https://makeawebsitehub.com/best-safe-web-fonts-html-css/))
-
-
-
-
-
-
-
-
-
-### Nevis
-(Only for the logo)
-![Foto van tekst](https://raw.githubusercontent.com/MartijnKeesmaat/Dating-app-pt/Loquino-patch-1/wiki/logo.png)
-
-
-
+# Logo
+![Foto van tekst](https://i.gyazo.com/6b6026601c7a341ffe6e6bbb36262135.gif)
+To add some extra playfullnes to our interface, we added a fun interaction to the logo. If hovered, the logo will animate between different sizes and colors.
 
 ## Icons 
 ![Foto van tekst](https://raw.githubusercontent.com/MartijnKeesmaat/Dating-app-pt/Loquino-patch-1/wiki/icons.png)
- 
-**Explanation**
-
-The concept leaves with these three icons. A certain function is linked to each icon. First the heart, this allows a user to indicate that he or she likes the other person. Secondly the conversation / ice-breaker, if the user clicks on this, the user can start a conversation. If the user tries to interact with someone for the first time, he will see two images where you can choose one. On the basis of the chosen images, it is checked whether you have anything in common with the person who wants to talk. Finally, the third icon stands for the match percentage. A match percentage is displayed based on the interests of people.
+First the heart, this allows a user to indicate that he or she likes the other person. Secondly, the conversation/ice-breaker. If the user clicks on this icon, he/she will start a conversation. If the user tries to interact with someone for the first time, he will see two images where you can choose one. Finally, the third icon stands for the match percentage. A match percentage is displayed based on the interests of people.
 
 ## Profile page
 
