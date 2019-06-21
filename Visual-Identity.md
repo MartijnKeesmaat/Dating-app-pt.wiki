@@ -49,30 +49,15 @@ Here you can see how we used Montserrat for a colorful application.
 
 # Logo
 ![Foto van tekst](https://i.gyazo.com/6b6026601c7a341ffe6e6bbb36262135.gif)
-To add some extra playfullnes to our interface, we added a fun interaction to the logo. If hovered, the logo will animate between different sizes and colors.
+To add some extra playfulness to our interface, we added a fun interaction to the logo. If hovered, the logo will animate between different sizes and colors.
 
 ## Icons 
 ![Foto van tekst](https://raw.githubusercontent.com/MartijnKeesmaat/Dating-app-pt/Loquino-patch-1/wiki/icons.png)
+
 First the heart, this allows a user to indicate that he or she likes the other person. Secondly, the conversation/ice-breaker. If the user clicks on this icon, he/she will start a conversation. If the user tries to interact with someone for the first time, he will see two images where you can choose one. Finally, the third icon stands for the match percentage. A match percentage is displayed based on the interests of people.
 
-## Profile page
-
-![](https://github.com/MartijnKeesmaat/Dating-app-pt/blob/visual-identity-user-page/wiki/profile-1.png)
-![](https://github.com/MartijnKeesmaat/Dating-app-pt/blob/visual-identity-user-page/wiki/profile-2.png)
-
-**Explanation**
-
-This is the profile page of each user. Only on your own account you can remove the account. The first image shows the account when the icebreaker is not yet completed. When you click on the message icon you start the icebreaker. Once completed, you see the percentage from that match (second image). You can also like someone's account by clicking on the heart icon. 
-
-Each profile shows a picture, name, age, city, bio, function and interests.
-
-
-
-GIF animation
-Furthermore, there is an animation as call to action. You can see this when you move your mouse over the Muze logo. Then the logo will change color and at the same time bounced to the front and back towards in front of the user.
-
-
-
-
 # Sources
-- Color Wheel Pro: Color Meaning. (z.d.). Geraadpleegd 21 juni 2019, van http://www.color-wheel-pro.com/color-meaning.html
+- Color Meaning: Meaning of The Color Purple. (2016, June 4). Retrieved June 21, 2019, from https://www.bourncreative.com/meaning-of-the-color-purple/
+- Color Wheel Pro: Color Meaning. (n.d.). Retrieved June 21, 2019, from http://www.color-wheel-pro.com/color-meaning.html
+- Google Fonts. (n.d.). Retrieved June 21, 2019, from https://fonts.google.com/specimen/Montserrat
+- Lollypop Design Studio. (n.d.). Top 5 Fonts and its usage. Retrieved from https://medium.muz.li/top-5-fonts-and-its-usage-39fb616f574b
