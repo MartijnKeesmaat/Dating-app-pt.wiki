@@ -1,11 +1,14 @@
 > Muze is a dating website for people in the music industry. You can find a likeminded person by filtering and start a conversation with an icebreaker.
 
-# Our dating app - Muze
-* Matching through films and series
-* Find a date in the airplane / train / bus / tram
-* Matching through photo's of subjects
-* **Match people based on their taste of music ** &#60;
-* Match through a poem or short story
+# Job Stories
+- When I am looking for a partner, I want to find someone with similar interests, So I can easily communicate with them.
+- When I am passionate about music, I want my partner to also have an interest in music, So I can share my passion for music with someone.
+- When I like certain things about music, I want to find someone who shares these interests regarding music, so we can enjoy them together.
+- When I am logging in for the first time, I want to create a profile that represents me, so I can have an opportunity to show the best side of myself.
+When I am looking for potential relations, I want to be able to filter the results, so I can have an influence on the results I am searching for.
+- When I come across a profile of someone I am interested in, I want to have an easy way to approach that person, So I can easily start a conversation.
+- When I have trouble connecting with people that I don't know, I want to be able to get to know someone I am interested in, in an effortless and painless manner, So I can start that first awkward conversation more easily.
+
 
 
 # User profile
@@ -14,7 +17,6 @@
 - Residence: Amsterdam
 - Hobbies: Singing
 - Status: Artist
-- Aim: So many connections build common artists or producers 
 
 ![](https://github.com/Loquino/pt-course-18-19/raw/master/Sources/fineas-gavre-1120985-unsplash.jpg)
 
